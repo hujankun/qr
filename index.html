@@ -21,67 +21,93 @@
     /* Mobile & tablet */
    @media (max-width: 768px) {
     /* form container full width */
-    .container {
-        width: 95% !important;
-        min-width: auto !important;
-        padding: 15px !important;
-    }
+        .container {
+            width: 95% !important;
+            min-width: auto !important;
+            padding: 15px !important;
+        }
 
-    /* kasih space kanan–kiri untuk semua section */
-    body {
-        padding-left: 15px !important;
-        padding-right: 15px !important;
-    }
+        /* kasih space kanan–kiri untuk semua section */
+        body {
+            padding-left: 15px !important;
+            padding-right: 15px !important;
+        }
 
-    /* judul */
-    h1 {
-        font-size: 28px !important;
-        line-height: 1.2;
-    }
+        /* judul */
+        h1 {
+            font-size: 28px !important;
+            line-height: 1.2;
+        }
 
-    span[style*="font-size: 40px"] {
-        font-size: 24px !important;
-    }
+        span[style*="font-size: 40px"] {
+            font-size: 24px !important;
+        }
 
-    /* semua box fitur jadi full width */
-    [style*="width: 30%"],
-    [style*="width:25%"],
-    [style*="width: 50%"],
-    [style*="width: 80%"] {
-        width: 100% !important;
-    }
+        /* semua box fitur jadi full width */
+        [style*="width: 30%"],
+        [style*="width:25%"],
+        [style*="width: 50%"],
+        [style*="width: 80%"] {
+            width: 100% !important;
+        }
 
-    /* flex → column */
-    [style*="display: flex"] {
-        flex-direction: column !important;
-        align-items: stretch !important;
-        gap: 20px !important;
-    }
+        /* flex → column */
+        [style*="display: flex"] {
+            flex-direction: column !important;
+            align-items: stretch !important;
+            gap: 20px !important;
+        }
 
-    /* card di Kenapa harus menggunakan QR Generator */
-    .kenapa-card {
-        background: #F5F5FD;
-        padding: 20px;
-        border-radius: 20px;
-        width: 100% !important;
-        margin: 0 auto; /* biar center */
-    }
+        /* card di Kenapa harus menggunakan QR Generator */
+        .kenapa-card {
+            background: #F5F5FD;
+            padding: 20px;
+            border-radius: 20px;
+            width: 100% !important;
+            margin: 0 auto; /* biar center */
+        }
 
-    /* teks tengah di HP */
-    .container,
-    .form-group,
-    #qrcode,
-    button {
-        text-align: center;
-    }
+        /* teks tengah di HP */
+        .container,
+        .form-group,
+        #qrcode,
+        button {
+            text-align: center;
+        }
 
-    input[type="text"],
-    input[type="color"],
-    input[type="file"],
-    input[type="range"] {
-        width: 100% !important;
+        input[type="text"],
+        input[type="color"],
+        input[type="file"],
+        input[type="range"] {
+            width: 100% !important;
+        }
+        .cardWhy {
+            width: 90% !important; /* default desktop */
+        }
+        .whyGenerate{
+            padding-right: 20px;
+            padding-left: 20px;
+            width: unset !important;
+        }
+        .whyGenerateCard{
+            width: unset !important;
+        }
+        .question{
+            width: unset !important;
+        }
     }
-}
+    .cardWhy {
+        width: 30%; /* default desktop */
+    }
+    .whyGenerate{
+        width: 80%;
+    }
+    .whyGenerateCard{
+        width: 25%;
+    }
+    .question{
+        width: 50%;
+    }
   </style>
 </head>
 <body>
@@ -145,7 +171,7 @@
             </div>
         <div>
             <div style="display: flex; width: 100%; justify-content: center; gap: 20px; margin-top: 70px;">
-                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px; width: 30%;">
+                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px; " class="cardWhy">
                     <img src="1.png" alt="QR Icon">
                     <div>
                         <div style="font-family: 'Inter'; color: black; padding-top: 20px; padding-bottom: 20px;">
@@ -156,7 +182,7 @@
                         </div>
                     </div>
                 </div>
-                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px;width: 30%;">
+                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px;" class="cardWhy">
                     <img src="4.png" alt="QR Icon">
                     <div >
                         <div style="font-family: 'Inter'; color: black;  padding-top: 20px; padding-bottom: 20px;">
@@ -169,7 +195,7 @@
                 </div>
             </div>
             <div style="display: flex; width: 100%; justify-content: center; gap: 20px; margin-top: 20px;">
-                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px; width: 30%;">
+                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px; " class="cardWhy">
                     <img src="2.png" alt="QR Icon">
                     <div>
                         <div style="font-family: 'Inter'; color: black; padding-top: 20px; padding-bottom: 20px;">
@@ -180,7 +206,7 @@
                         </div>
                     </div>
                 </div>
-                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px;width: 30%;">
+                <div style="background: #FFFFFF; padding: 20px; border-radius: 20px;" class="cardWhy">
                     <img src="3.png" alt="QR Icon">
                     <div >
                         <div style="font-family: 'Inter'; color: black;  padding-top: 20px; padding-bottom: 20px;">
@@ -193,15 +219,15 @@
                 </div>
             </div>
         </div>
-        <div style="display: flex; justify-content: center; border-radius: 20px;  margin-top: 70px; ">
-            <div style="background: #FFFFFF; border-radius: 20px; width: 80%;padding-top: 50px;padding-bottom: 50px;">
+        <div style="display: flex; justify-content: center; border-radius: 20px;  margin-top: 70px;">
+            <div style="background: #FFFFFF; border-radius: 20px;padding-top: 50px;padding-bottom: 50px;" class="whyGenerate">
                 <div style="text-align: center;">
                     <span style="font-family: 'Bricolage Grotesque'; color: black; font-size: 40px; ">
                         Kenapa harus menggunakan QR Generator?
                     </span>
                 </div>
                 <div style="display: flex;justify-content: center; gap: 20px; margin-top: 20px; ">
-                    <div style="background: #F5F5FD; padding: 20px; border-radius: 20px; width:25%;">
+                    <div style="background: #F5F5FD; padding: 20px; border-radius: 20px; " class="whyGenerateCard">
                         <img src="7.png" alt="QR Icon">
                         <div>
                             <div style="font-family: 'Inter'; color: black; padding-top: 20px; padding-bottom: 20px;">
@@ -212,7 +238,7 @@
                             </div>
                         </div>
                     </div>
-                    <div style="background: #F5F5FD; padding: 20px; border-radius: 20px;width:25%;">
+                    <div style="background: #F5F5FD; padding: 20px; border-radius: 20px;" class="whyGenerateCard">
                         <img src="6.png" alt="QR Icon">
                         <div >
                             <div style="font-family: 'Inter'; color: black;  padding-top: 20px; padding-bottom: 20px;">
@@ -223,7 +249,7 @@
                             </div>
                         </div>
                     </div>
-                    <div style="background: #F5F5FD; padding: 20px; border-radius: 20px;width:25%;">
+                    <div style="background: #F5F5FD; padding: 20px; border-radius: 20px;" class="whyGenerateCard">
                         <img src="5.png" alt="QR Icon">
                         <div >
                             <div style="font-family: 'Inter'; color: black;  padding-top: 20px; padding-bottom: 20px;">
@@ -245,19 +271,19 @@
             </div>
             <div style="display: grid; gap: 20px; margin-top: 40px;">
                 <div style="display: flex; justify-content: center;">
-                    <div style="background: #ffffff; width: 50%; padding: 20px; border-radius: 20px">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 20px" class="question">
                         <strong>Apakah tool ini gratis?</strong>
                         <div style="color: rgba(0, 0, 0, 0.6); margin-top: 10px;">Ya, 100% gratis dengan iklan untuk mendukung layanan.</div>
                     </div>
                 </div>
                 <div style="display: flex; justify-content: center;">
-                    <div style="background: #ffffff; width: 50%; padding: 20px; border-radius: 20px">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 20px" class="question">
                         <strong>Apakah saya perlu install aplikasi?</strong>
                         <div style="color: rgba(0, 0, 0, 0.6); margin-top: 10px;">Tidak. Tool ini sepenuhnya online, cukup buka lewat browser.</div>
                     </div>
                 </div>
                 <div style="display: flex; justify-content: center;">
-                    <div style="background: #ffffff; width: 50%; padding: 20px; border-radius: 20px">
+                    <div style="background: #ffffff; padding: 20px; border-radius: 20px" class="question">
                         <strong>Apakah data saya aman?</strong>
                         <div style="color: rgba(0, 0, 0, 0.6); margin-top: 10px;">Aman, semua data diproses langsung di perangkat Anda dan tidak disimpan di server.</div>
                     </div>
